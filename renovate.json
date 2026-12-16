@@ -10,7 +10,7 @@
       "groupSlug": "all-minor-patch"
     }
   ],
-  "schedule": ["* 2-5 * * *"],
+  "schedule": ["* 2-5 * * 1"],
   "updateNotScheduled": false,
   "timezone": "Europe/London",
   "rebaseWhen": "conflicted",
