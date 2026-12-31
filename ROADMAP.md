@@ -51,6 +51,17 @@ A read-only, public link for a completed match's scorecard — something to send
   function + tests.
 - [ ] A read-only shared-scorecard page rendering it, no auth required.
 
+### 5. Offline scoring — *Retention, Engagement*
+Cricket grounds often have poor signal. A match in progress already auto-saves to `localStorage`, but
+the app itself still needs a connection to load. Make it installable and able to open offline.
+
+- [ ] A web app manifest with name, colours and icons (including 192px and 512px), linked from every
+  page, so the app can be added to a phone's home screen. Tests included.
+- [ ] A small service worker that caches the app shell and the setup, teams, match, scoreboard and
+  summary pages, so a match can be started and scored with no signal. Never cache `/api/*` or
+  signed-in pages, and make sure a new deploy replaces the old cache. *Check:* load the site, switch
+  to airplane mode, then reload mid-match and carry on scoring.
+
 ## Yarn 4 migration — *Tech debt*
 
 Yarn 1 is frozen (security fixes only), and Cloudflare Workers Builds defaults to Yarn 4. Until this
